@@ -12,7 +12,7 @@ See the [[Building|Building]] page.
 See the [Copyright](https://github.com/ES-Justin-Kim/2D-to-3D-Modeling-using-AI/tree/develop/COPYRIGHT.md) file.
 
 ## Contact
-Hyeon Su Jeong - mses1572@naver.com  
-Kang Wook Lee - zu7342@naver.com  
-Jeong Hwan Kim - dkakdfd@naver.com  
-Ji Won Park - since1909@naver.com
+* Hyeon Su Jeong - mses1572@naver.com  
+* Kang Wook Lee - zu7342@naver.com  
+* Jeong Hwan Kim - dkakdfd@naver.com  
+* Ji Won Park - since1909@naver.com
