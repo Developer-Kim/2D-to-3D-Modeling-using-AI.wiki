@@ -9,7 +9,7 @@
 See the [[Building|Building]] page.
 
 ## License
-See the [copyright](https://github.com/ES-Justin-Kim/2D-to-3D-Modeling-using-AI/tree/develop/COPYRIGHT.md) file.
+See the [Copyright](https://github.com/ES-Justin-Kim/2D-to-3D-Modeling-using-AI/tree/develop/COPYRIGHT.md) file.
 
 ## Contact
 Hyeon Su Jeong - mses1572@naver.com  
