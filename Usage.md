@@ -1,4 +1,5 @@
-# How to use the Project
+# How to use the Project  
+## Execution  
 ```
 cd Make3D
 python3 Make.py
@@ -9,11 +10,16 @@ python3 Make.py
 ③ - 물체를 제외한 배경을 지우는 Masking 기능을 설정합니다.  
 ④ - 3D 모델링을 시작합니다.  
 Opthon : L(Low) M(Middle) H(High) - 결과물의 퀄리티를 조정합니다. (퀄리티가 높을수록 시간이 오래 걸립니다.) 
-*** 
-<img src="https://user-images.githubusercontent.com/39071723/82824953-3f9a5600-9ee5-11ea-9229-8e597f0a836b.png" width="450" height="600"></img>
-&nbsp; &nbsp;
-<img src="https://user-images.githubusercontent.com/39071723/82825251-dc5cf380-9ee5-11ea-9c2c-1ad924bb3989.png" width="450" height="600"></img>
-Feature Button - 사진마다 특징점이 잡힌 위치를 보여줍니다.  
+## View
+<img src="https://user-images.githubusercontent.com/39071723/82824953-3f9a5600-9ee5-11ea-9229-8e597f0a836b.png" width="550" height="700"></img>  
+Features Button - 사진마다 특징점이 잡힌 위치를 보여줍니다.  
+<img src="https://user-images.githubusercontent.com/39071723/82825251-dc5cf380-9ee5-11ea-9c2c-1ad924bb3989.png" width="550" height="700"></img>  
+Matches Button - 사진과 사진 사이의 특징점 쌍을 보여줍니다.  
+<img src="https://user-images.githubusercontent.com/39071723/82825746-bb48d280-9ee6-11ea-9acf-d618d3d6593c.png" width="150" height="150"></img>  
+QR Button - QR Code를 보여줍니다.  
+Camera Button - 사진 캡쳐를 저장합니다.  
+## Result
+
 
 
 
