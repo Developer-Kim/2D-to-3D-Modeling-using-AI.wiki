@@ -21,7 +21,7 @@ Opthon : L(Low) M(Middle) H(High) - 결과물의 퀄리티를 조정합니다. (
 * QR Button - QR Code를 보여줍니다.  
 * Camera Button - 사진 캡쳐를 저장합니다.  
 ## Result
-<img src="https://user-images.githubusercontent.com/39071723/82830703-6bbbd400-9ef1-11ea-8d84-ee1b5baaa4c5.gif" width="900" height="600"></img> 
+<img src="https://user-images.githubusercontent.com/39071723/82830703-6bbbd400-9ef1-11ea-8d84-ee1b5baaa4c5.gif" width="900" height="500"></img> 
 
 
 
