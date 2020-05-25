@@ -6,6 +6,7 @@
 * [tensorflow](https://pypi.org/project/tensorflow/1.13.1/) version 1.13.1
 * [keras](https://pypi.org/project/Keras/2.2.0/) version 2.2.0
 * [opencv-python](https://pypi.org/project/opencv-python/)
+* libjpeg62 ```apt-get install libjpeg62```
 * [scikit-image](https://pypi.org/project/scikit-image/)
 * [Eigen](http://eigen.tuxfamily.org) version 3.2
 * [OpenCV](http://opencv.org) version 2.4 or higher
