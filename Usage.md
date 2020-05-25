@@ -3,4 +3,17 @@
 cd Make3D
 python3 Make.py
 ```
+<img src="https://user-images.githubusercontent.com/39071723/82823726-12e53f00-9ee3-11ea-8a72-6dbcd2f33269.png" width="900" height="500"></img>  
+① - output 경로를 지정합니다.  
+② - 각각의 Binary 실행 파일의 옵션을 지정할 수 있습니다.  
+③ - 물체를 제외한 배경을 지우는 Masking 기능을 설정합니다.  
+④ - 3D 모델링을 시작합니다.  
+Opthon : L(Low) M(Middle) H(High) - 결과물의 퀄리티를 조정합니다. (퀄리티가 높을수록 시간이 오래 걸립니다.) 
+*** 
+<img src="https://user-images.githubusercontent.com/39071723/82824953-3f9a5600-9ee5-11ea-9229-8e597f0a836b.png" width="450" height="600"></img>
+&nbsp; &nbsp;
+<img src="https://user-images.githubusercontent.com/39071723/82825251-dc5cf380-9ee5-11ea-9c2c-1ad924bb3989.png" width="450" height="600"></img>
+Feature Button - 사진마다 특징점이 잡힌 위치를 보여줍니다.  
+
+
 
