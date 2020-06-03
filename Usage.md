@@ -5,7 +5,7 @@ cd Make3D
 python3 Make.py
 ```
 <img src="https://user-images.githubusercontent.com/39071723/82823726-12e53f00-9ee3-11ea-8a72-6dbcd2f33269.png" width="900" height="500"></img>  
-① - output 경로를 지정합니다.  
+① - 먼저 Image 폴더에 3D 모델링을 하고자 하는 객체의 다각도 사진을 넣고 output 경로를 지정합니다.  
 ② - 각각의 Binary 실행 파일의 옵션을 지정할 수 있습니다.  
 ③ - 물체를 제외한 배경을 지우는 Masking 기능을 설정합니다.  
 ④ - 3D 모델링을 시작합니다.  
